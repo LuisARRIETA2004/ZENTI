@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" fill="none">
+  <defs>
+    <linearGradient id="action" x1="203" y1="167" x2="506" y2="362" gradientUnits="userSpaceOnUse"><stop stop-color="#526E88"/><stop offset=".36" stop-color="#1C344D"/><stop offset="1" stop-color="#0B1421"/></linearGradient>
+    <radialGradient id="sportLens" cx="0" cy="0" r="1" gradientTransform="matrix(59 53 -51 57 350 239)" gradientUnits="userSpaceOnUse"><stop stop-color="#A1E7FF"/><stop offset=".14" stop-color="#3D7897"/><stop offset=".48" stop-color="#0B1C2D"/><stop offset="1" stop-color="#060B12"/></radialGradient>
+    <filter id="shadow" x="103" y="112" width="514" height="345" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <ellipse cx="359" cy="383" fill="#020914" fill-opacity=".75" rx="213" ry="39" filter="url(#shadow)"/>
+  <path d="M164 184c0-21 17-38 38-38h314c21 0 38 17 38 38v155c0 21-17 38-38 38H202c-21 0-38-17-38-38V184Z" fill="url(#action)" stroke="#7590A9" stroke-opacity=".7" stroke-width="3"/>
+  <path d="M188 184c0-9 7-16 16-16h118v183H204c-9 0-16-7-16-16V184Z" fill="#172D43" stroke="#405D78"/>
+  <circle cx="350" cy="252" r="91" fill="#0A1420" stroke="#6E89A2" stroke-width="7"/>
+  <circle cx="350" cy="252" r="75" fill="url(#sportLens)" stroke="#142235" stroke-width="5"/>
+  <circle cx="350" cy="252" r="31" fill="#07111D" stroke="#6BC8EC" stroke-opacity=".55" stroke-width="3"/>
+  <circle cx="338" cy="238" r="9" fill="#CCF5FF" fill-opacity=".8"/>
+  <rect x="471" y="203" width="48" height="26" rx="6" fill="#091522" stroke="#53718D" stroke-width="2"/>
+  <path d="M482 216h25" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M482 281c8-11 20-11 28 0v48h-28v-48Z" fill="#13263A" stroke="#49657F"/>
+  <circle cx="496" cy="296" r="5" fill="#FB7185"/>
+  <path d="M208 353h84" stroke="#6F899F" stroke-width="2"/>
+  <text x="210" y="329" fill="#D8E5EF" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">ZENTI</text>
+  <text x="265" y="329" fill="#38BDF8" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">SPORT</text>
+  <path d="M232 144v-19m43 19v-19m43 19v-19" stroke="#7290AA" stroke-width="3" stroke-linecap="round"/>
+  <path d="M177 215h-12m12 35h-12m12 35h-12" stroke="#38BDF8" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+</svg>
